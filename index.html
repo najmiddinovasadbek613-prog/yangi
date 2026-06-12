@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Job Discovery Platform</title>
+</head>
+
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-menu"></i>
+            </div>
+            <div class="menu-container">
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-compass"></i>
+                        <span>Explore</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-folder"></i>
+                        <span>Folder</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-bell"></i>
+                        <span>Alerts</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-user-circle"></i>
+                        <span>Profile</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+
+        <main class="main">
+            <div class="filter-panel">
+                <h2>Find Matching Jobs</h2>
+
+                <div class="search-box">
+                    <input type="text" placeholder="Add a role or company or type">
+                </div>
+
+                <div class="filter-section">
+                    <h3>Companies</h3>
+                    <div class="company-tags">
+                        <span class="tag"><i class="fab fa-google brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                        <span class="tag"><i class="fab fa-facebook brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                        <span class="tag"><i class="fab fa-amazon brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                        <span class="tag"><i class="fab fa-apple brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                        <span class="tag"><i class="fab fa-microsoft brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                        <span class="tag"><i class="fab fa-netflix brand-icon" aria-hidden="true"></i><i
+                                class="fas fa-times"></i></span>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Salary Range</h3>
+                    <p class="salary-avg">The average listing price is $84,000</p>
+                    <div class="salary-range">
+                        <input type="range" min="0" max="200000" value="72000" class="range-input">
+                        <div class="range-labels">
+                            <span>$72,000</span>
+                            <span>$120,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Experience Level</h3>
+                    <p class="experience-level">Entry Level, Mid Le... <i class="fas fa-edit"></i></p>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Location</h3>
+                    <p class="location-text">Los Angels, San Jose, San F... <i class="fas fa-edit"></i></p>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Job Types</h3>
+                    <div class="job-type-buttons">
+                        <button class="job-type active">Any</button>
+                        <button class="job-type">Full-Time</button>
+                        <button class="job-type">Contract</button>
+                    </div>
+                </div>
+
+                <div class="upgrade-banner">
+                    <i class="fas fa-chart-bar"></i>
+                    <div>
+                        <h4>Upgrade to pro</h4>
+                        <p>Get more insights</p>
+                    </div>
+                    <button class="upgrade-btn">Upgrade</button>
+                </div>
+            </div>
+
+            <div class="jobs-section">
+                <div class="section-header">
+                    <h2>Discover Jobs 🔥</h2>
+                    <input type="text" placeholder="Search a job or position" class="search-jobs">
+                </div>
+
+                <div class="job-cards">
+                    <div class="job-card">
+                        <div class="job-icon pink"></div>
+                        <h3>UX Designer</h3>
+                        <p class="company">Dribbble</p>
+                        <p class="salary">$80,000 / y</p>
+                    </div>
+                    <div class="job-card">
+                        <div class="job-icon blue"></div>
+                        <h3>UX Designer L3</h3>
+                        <p class="company">Facebook</p>
+                        <p class="salary">$96,000 / y</p>
+                    </div>
+                    <div class="job-card">
+                        <div class="job-icon green"></div>
+                        <h3>UX Designer L2</h3>
+                        <p class="company">Spotify</p>
+                        <p class="salary">$115,000 / y</p>
+                    </div>
+                    <div class="job-card">
+                        <div class="job-icon red"></div>
+                        <h3>UX Designer</h3>
+                        <p class="company">Pinterest</p>
+                        <p class="salary">$96,000 / y</p>
+                    </div>
+                    <div class="job-card">
+                        <div class="job-icon orange"></div>
+                        <h3>UX Designer</h3>
+                        <p class="company">Ubuntu</p>
+                        <p class="salary">$80,000 / y</p>
+                    </div>
+                </div>
+
+                <div class="featured-section">
+                    <div class="section-header">
+                        <h2>Featured Jobs</h2>
+                        <a href="#" class="see-all">See all</a>
+                    </div>
+
+                    <div class="featured-cards">
+                        <div class="featured-card blue-gradient">
+                            <div class="card-logo">
+                                <i class="fas fa-firefox"></i>
+                            </div>
+                            <h3>Software Engineer</h3>
+                            <p class="card-company">Facebook</p>
+                            <div class="card-tags">
+                                <span class="tag-small">Full-Time</span>
+                                <span class="tag-small">Junior</span>
+                            </div>
+                            <p class="card-salary">$180,00 / year</p>
+                            <p class="card-location">California, USA</p>
+                        </div>
+
+                        <div class="featured-card purple-gradient">
+                            <div class="card-logo">
+                                <i class="fas fa-google"></i>
+                            </div>
+                            <h3>Full-Stack Developer</h3>
+                            <p class="card-company">Google</p>
+                            <div class="card-tags">
+                                <span class="tag-small">Design</span>
+                                <span class="tag-small">Full-Time</span>
+                                <span class="tag-small">Junior</span>
+                            </div>
+                            <p class="card-salary">$140,00 / year</p>
+                            <p class="card-location">Texas</p>
+                        </div>
+
+                        <div class="featured-card coral-gradient">
+                            <div class="card-logo">
+                                <i class="fas fa-google"></i>
+                            </div>
+                            <h3>Full-Stack Developer</h3>
+                            <p class="card-company">Google</p>
+                            <div class="card-tags">
+                                <span class="tag-small">Design</span>
+                                <span class="tag-small">Full-Time</span>
+                            </div>
+                            <p class="card-salary">$140,00 / year</p>
+                            <p class="card-location">Austin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-sidebar">
+                <h2>Hot Jobs 🔥</h2>
+                <div class="hot-job">
+                    <div class="hot-job-icon">🍔</div>
+                    <div>
+                        <h3>UX Designer</h3>
+                        <p>Burger King</p>
+                    </div>
+                    <p class="hot-job-salary">$96,000 / y</p>
+                    <p class="hot-job-location">Los Angeles, US</p>
+                </div>
+
+                <div class="hot-job">
+                    <div class="hot-job-icon">🎵</div>
+                    <div>
+                        <h3>UX Designer</h3>
+                        <p>Beats</p>
+                    </div>
+                    <p class="hot-job-salary">$84,000 / y</p>
+                    <p class="hot-job-location">Florida, US</p>
+                </div>
+
+                <div class="hot-job">
+                    <div class="hot-job-icon">🎵</div>
+                    <div>
+                        <h3>UX Designer L3</h3>
+                        <p>Spotify</p>
+                    </div>
+                    <p class="hot-job-salary">$84,000 / y</p>
+                    <p class="hot-job-location">Florida, US</p>
+                </div>
+
+                <h2 style="margin-top: 30px;">Salary Trend</h2>
+                <div class="salary-trend">
+                    <canvas id="trendChart"></canvas>
+                </div>
+
+                <div class="trend-filters">
+                    <select class="trend-select">
+                        <option>Monthly</option>
+                    </select>
+                    <select class="trend-select">
+                        <option>Year</option>
+                    </select>
+                    <button class="trend-btn">📊</button>
+                </div>
+
+                <div class="trend-buttons">
+                    <button class="trend-period active">Weekly</button>
+                    <button class="trend-period">Quarterly</button>
+                    <button class="trend-period">Biannually</button>
+                    <button class="trend-period">Yearly</button>
+                    <button class="trend-period">Default</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
